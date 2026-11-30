@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-30",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 49,
+    "price": 428.79,
+    "value": 21010.71,
+    "status": "filled"
+  },
+  {
+    "date": "2026-11-30",
+    "ticker": "MA",
+    "side": "buy",
+    "shares": 16,
+    "price": 662.295,
+    "value": 10596.72,
+    "status": "filled"
+  },
+  {
     "date": "2026-11-28",
     "ticker": "V",
     "side": "buy",
