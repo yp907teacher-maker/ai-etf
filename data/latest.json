@@ -1,34 +1,39 @@
 {
   "date": "2026-12-02",
   "account_id": "acc_001",
-  "nav": 94219.84,
-  "cash": 74151.22,
-  "invested_value": 20068.62,
+  "nav": 94157.14,
+  "cash": 84104.36,
+  "invested_value": 10052.77,
   "positions": [
     {
-      "ticker": "COST",
-      "shares": 9,
-      "price": 1084.14,
-      "value": 9757.26,
-      "pct_of_nav": 0.1036,
+      "ticker": "MA",
+      "shares": 15,
+      "price": 670.185,
+      "value": 10052.77,
+      "pct_of_nav": 0.1068,
       "pe_ratio": null,
-      "return_1d": 0.0065734499470783015,
-      "return_1w": null,
-      "return_1m": null
-    },
-    {
-      "ticker": "V",
-      "shares": 24,
-      "price": 429.64,
-      "value": 10311.36,
-      "pct_of_nav": 0.1094,
-      "pe_ratio": null,
-      "return_1d": 0.010989010989010893,
+      "return_1d": 0.013251791599891123,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "V",
+      "side": "sell",
+      "shares": 24,
+      "price": 428.79625,
+      "value": 10291.11,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "sell",
+      "shares": 9,
+      "price": 1078.19,
+      "value": 9703.71,
+      "status": "filled"
+    },
     {
       "ticker": "MA",
       "side": "sell",
@@ -70,7 +75,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.18489060412235658,
+  "drawdown_pct": 0.18543303084608617,
   "top10": [
     {
       "ticker": "MA",
@@ -474,10 +479,10 @@
     },
     {
       "date": "2026-12-02",
-      "nav": 94217.86
+      "nav": 94219.84
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-02T14:16:14.671990Z",
+  "generated_at": "2026-12-02T14:33:57.330739Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
