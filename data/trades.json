@@ -20,6 +20,15 @@
   {
     "date": "2026-12-02",
     "ticker": "MA",
+    "side": "buy",
+    "shares": 16,
+    "price": 669.525,
+    "value": 10712.4,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "MA",
     "side": "sell",
     "shares": 16,
     "price": 666.06375,
