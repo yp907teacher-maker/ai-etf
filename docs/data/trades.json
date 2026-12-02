@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-02",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 24,
+    "price": 428.79625,
+    "value": 10291.11,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "COST",
+    "side": "sell",
+    "shares": 9,
+    "price": 1078.19,
+    "value": 9703.71,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
     "ticker": "MA",
     "side": "sell",
     "shares": 16,
