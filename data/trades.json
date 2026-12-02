@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-02",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 16,
+    "price": 666.06375,
+    "value": 10657.02,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 9,
+    "price": 1080.204444,
+    "value": 9721.84,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 428.805,
+    "value": 10291.32,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 49,
+    "price": 428.79,
+    "value": 21010.71,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "MA",
+    "side": "buy",
+    "shares": 16,
+    "price": 662.295,
+    "value": 10596.72,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-01",
     "ticker": "V",
     "side": "sell",
