@@ -1,29 +1,29 @@
 {
   "date": "2026-12-03",
   "account_id": "acc_001",
-  "nav": 94032.51,
+  "nav": 94038.37,
   "cash": 73850.38,
-  "invested_value": 20182.12,
+  "invested_value": 20187.99,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1099.605,
-      "value": 9896.44,
-      "pct_of_nav": 0.1052,
+      "price": 1100.07,
+      "value": 9900.63,
+      "pct_of_nav": 0.1053,
       "pe_ratio": null,
-      "return_1d": 0.008543598492144342,
+      "return_1d": 0.008970090526373693,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 428.57,
-      "value": 10285.68,
+      "price": 428.64,
+      "value": 10287.36,
       "pct_of_nav": 0.1094,
       "pe_ratio": null,
-      "return_1d": -0.010482325506222485,
+      "return_1d": -0.010320703747315987,
       "return_1w": null,
       "return_1m": null
     }
@@ -102,12 +102,12 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17804569080343086,
+  "drawdown_pct": 0.1779944675376487,
   "top10": [
     {
       "ticker": "MA",
       "rank": 1,
-      "score": 75.5
+      "score": 76.0
     },
     {
       "ticker": "PLTR",
@@ -122,7 +122,7 @@
     {
       "ticker": "V",
       "rank": 4,
-      "score": 53.5
+      "score": 53.0
     }
   ],
   "watchlist": {
@@ -511,10 +511,10 @@
     },
     {
       "date": "2026-12-03",
-      "nav": 94026.97
+      "nav": 94032.51
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-03T18:24:12.503833Z",
+  "generated_at": "2026-12-03T18:35:18.532340Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
