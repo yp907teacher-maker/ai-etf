@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "account_id": "acc_001",
-  "nav": 94215.56,
-  "cash": 83433.64,
-  "invested_value": 10781.92,
+  "nav": 93964.57,
+  "cash": 83433.21,
+  "invested_value": 10531.36,
   "positions": [
     {
       "ticker": "MA",
       "shares": 16,
-      "price": 673.87,
-      "value": 10781.92,
-      "pct_of_nav": 0.1144,
+      "price": 658.21,
+      "value": 10531.36,
+      "pct_of_nav": 0.1121,
       "pe_ratio": null,
-      "return_1d": 0.01882313809682206,
+      "return_1d": -0.020797691128996293,
       "return_1w": null,
       "return_1m": null
     }
@@ -65,40 +65,29 @@
       "price": 428.805,
       "value": 10291.32,
       "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "sell",
-      "shares": 49,
-      "price": 428.79,
-      "value": 21010.71,
-      "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "buy",
-      "shares": 16,
-      "price": 662.295,
-      "value": 10596.72,
-      "status": "filled"
     }
   ],
-  "drawdown_pct": 0.18492763101833046,
+  "drawdown_pct": 0.18709898163059346,
   "top10": [
     {
       "ticker": "MA",
       "rank": 1,
-      "score": 80.66666666666666
+      "score": 75.5
+    },
+    {
+      "ticker": "PLTR",
+      "rank": 2,
+      "score": 63.5
     },
     {
       "ticker": "COST",
-      "rank": 2,
-      "score": 60.66666666666666
+      "rank": 3,
+      "score": 55.5
     },
     {
       "ticker": "V",
-      "rank": 3,
-      "score": 56.666666666666664
+      "rank": 4,
+      "score": 53.5
     }
   ],
   "watchlist": {
@@ -125,8 +114,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": 0.008364,
-    "qqq_1d": 0.01802
+    "spy_1d": -0.000257,
+    "qqq_1d": -0.005597
   },
   "nav_history": [
     {
@@ -487,10 +476,10 @@
     },
     {
       "date": "2026-12-02",
-      "nav": 94214.76
+      "nav": 94215.56
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-02T16:19:50.153720Z",
+  "generated_at": "2026-12-03T13:04:17.370163Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
