@@ -1,29 +1,29 @@
 {
   "date": "2026-12-04",
   "account_id": "acc_001",
-  "nav": 94119.08,
+  "nav": 94129.43,
   "cash": 73850.15,
-  "invested_value": 20268.93,
+  "invested_value": 20279.28,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1102.45,
-      "value": 9922.05,
-      "pct_of_nav": 0.1054,
+      "price": 1104.0,
+      "value": 9936.0,
+      "pct_of_nav": 0.1056,
       "pe_ratio": null,
-      "return_1d": 0.0065646513156693885,
+      "return_1d": 0.007979840403191945,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 431.12,
-      "value": 10346.88,
+      "price": 430.97,
+      "value": 10343.28,
       "pct_of_nav": 0.1099,
       "pe_ratio": null,
-      "return_1d": 0.0018358004322264784,
+      "return_1d": 0.0014872307299050572,
       "return_1w": null,
       "return_1m": null
     }
@@ -78,7 +78,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17728896757497345,
+  "drawdown_pct": 0.17719849644854943,
   "top10": [
     {
       "ticker": "MA",
@@ -129,10 +129,6 @@
     "qqq_1d": 0.008855
   },
   "nav_history": [
-    {
-      "date": "2026-08-10",
-      "nav": 114208.12
-    },
     {
       "date": "2026-08-11",
       "nav": 114294.68
@@ -488,9 +484,13 @@
     {
       "date": "2026-12-03",
       "nav": 94025.36
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 94119.08
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-04T19:34:13.463886Z",
+  "generated_at": "2026-12-04T21:32:04.584214Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
