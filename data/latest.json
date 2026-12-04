@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "account_id": "acc_001",
-  "nav": 94025.36,
-  "cash": 73850.38,
-  "invested_value": 20174.98,
+  "nav": 94119.08,
+  "cash": 73850.15,
+  "invested_value": 20268.93,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1096.8375,
-      "value": 9871.54,
-      "pct_of_nav": 0.105,
+      "price": 1102.45,
+      "value": 9922.05,
+      "pct_of_nav": 0.1054,
       "pe_ratio": null,
-      "return_1d": 0.00600528299810154,
+      "return_1d": 0.0065646513156693885,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 429.31,
-      "value": 10303.44,
-      "pct_of_nav": 0.1096,
+      "price": 431.12,
+      "value": 10346.88,
+      "pct_of_nav": 0.1099,
       "pe_ratio": null,
-      "return_1d": -0.008773752626353609,
+      "return_1d": 0.0018358004322264784,
       "return_1w": null,
       "return_1m": null
     }
@@ -76,53 +76,29 @@
       "price": 669.525,
       "value": 10712.4,
       "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "sell",
-      "shares": 16,
-      "price": 666.06375,
-      "value": 10657.02,
-      "status": "filled"
-    },
-    {
-      "ticker": "COST",
-      "side": "buy",
-      "shares": 9,
-      "price": 1080.204444,
-      "value": 9721.84,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "buy",
-      "shares": 24,
-      "price": 428.805,
-      "value": 10291.32,
-      "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17810819018062232,
+  "drawdown_pct": 0.17728896757497345,
   "top10": [
     {
       "ticker": "MA",
       "rank": 1,
-      "score": 76.0
-    },
-    {
-      "ticker": "PLTR",
-      "rank": 2,
-      "score": 63.5
+      "score": 79.25
     },
     {
       "ticker": "COST",
+      "rank": 2,
+      "score": 57.75
+    },
+    {
+      "ticker": "FTNT",
       "rank": 3,
-      "score": 55.5
+      "score": 56.75
     },
     {
       "ticker": "V",
       "rank": 4,
-      "score": 53.0
+      "score": 54.25
     }
   ],
   "watchlist": {
@@ -149,8 +125,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.000257,
-    "qqq_1d": -0.005597
+    "spy_1d": 0.000433,
+    "qqq_1d": 0.008855
   },
   "nav_history": [
     {
@@ -511,10 +487,10 @@
     },
     {
       "date": "2026-12-03",
-      "nav": 94022.32
+      "nav": 94025.36
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-03T20:39:39.343430Z",
+  "generated_at": "2026-12-04T19:34:13.463886Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
