@@ -96,8 +96,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": 0.000433,
-    "qqq_1d": 0.008855
+    "spy_1d": -0.015017,
+    "qqq_1d": -0.026407
   },
   "nav_history": [
     {
@@ -462,6 +462,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-05T02:22:51.438598Z",
+  "generated_at": "2026-12-05T02:35:46.479517Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
