@@ -1,29 +1,29 @@
 {
   "date": "2026-12-05",
   "account_id": "acc_001",
-  "nav": 94147.34,
+  "nav": 94174.1,
   "cash": 73850.15,
-  "invested_value": 20297.19,
+  "invested_value": 20323.95,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1105.99,
-      "value": 9953.91,
-      "pct_of_nav": 0.1057,
+      "price": 1107.5497,
+      "value": 9967.95,
+      "pct_of_nav": 0.1058,
       "pe_ratio": null,
-      "return_1d": 0.009796760586527417,
+      "return_1d": 0.011220806018662271,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 430.97,
-      "value": 10343.28,
-      "pct_of_nav": 0.1099,
+      "price": 431.5,
+      "value": 10356.0,
+      "pct_of_nav": 0.11,
       "pe_ratio": null,
-      "return_1d": 0.0014872307299050572,
+      "return_1d": 0.002718843678107536,
       "return_1w": null,
       "return_1m": null
     }
@@ -54,12 +54,12 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17704194206456336,
+  "drawdown_pct": 0.17680802831160594,
   "top10": [
     {
       "ticker": "MA",
       "rank": 1,
-      "score": 82.66666666666666
+      "score": 82.0
     },
     {
       "ticker": "COST",
@@ -69,7 +69,7 @@
     {
       "ticker": "V",
       "rank": 3,
-      "score": 54.666666666666664
+      "score": 55.333333333333336
     }
   ],
   "watchlist": {
@@ -96,8 +96,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.015017,
-    "qqq_1d": -0.026407
+    "spy_1d": 0.000433,
+    "qqq_1d": 0.008855
   },
   "nav_history": [
     {
@@ -462,6 +462,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-05T00:22:14.778584Z",
+  "generated_at": "2026-12-05T01:09:28.298735Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
