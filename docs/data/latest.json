@@ -1,23 +1,58 @@
 {
   "date": "2026-12-08",
   "account_id": "acc_001",
-  "nav": 94308.88,
-  "cash": 84186.13,
-  "invested_value": 10122.75,
+  "nav": 94282.87,
+  "cash": 74044.21,
+  "invested_value": 20238.66,
   "positions": [
     {
-      "ticker": "MA",
-      "shares": 15,
-      "price": 674.85,
-      "value": 10122.75,
-      "pct_of_nav": 0.1073,
+      "ticker": "COST",
+      "shares": 9,
+      "price": 1084.3398,
+      "value": 9759.06,
+      "pct_of_nav": 0.1035,
       "pe_ratio": null,
-      "return_1d": 0.00044474093840348117,
+      "return_1d": -0.011297402277680058,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "V",
+      "shares": 24,
+      "price": 436.65,
+      "value": 10479.6,
+      "pct_of_nav": 0.1112,
+      "pe_ratio": null,
+      "return_1d": 0.0071270412399667285,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "MA",
+      "side": "sell",
+      "shares": 15,
+      "price": 672.858,
+      "value": 10092.87,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "buy",
+      "shares": 9,
+      "price": 1092.462222,
+      "value": 9832.16,
+      "status": "filled"
+    },
+    {
+      "ticker": "V",
+      "side": "buy",
+      "shares": 24,
+      "price": 433.424584,
+      "value": 10402.19,
+      "status": "filled"
+    },
     {
       "ticker": "MA",
       "side": "buy",
@@ -43,12 +78,12 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.1756298931986167,
+  "drawdown_pct": 0.17585725107284775,
   "top10": [
     {
       "ticker": "MA",
       "rank": 1,
-      "score": 66.25
+      "score": 66.75
     },
     {
       "ticker": "COST",
@@ -63,7 +98,7 @@
     {
       "ticker": "V",
       "rank": 4,
-      "score": 55.5
+      "score": 55.0
     }
   ],
   "watchlist": {
@@ -456,6 +491,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-08T06:51:08.073635Z",
+  "generated_at": "2026-12-08T22:11:42.523996Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
