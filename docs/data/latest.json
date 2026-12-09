@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "account_id": "acc_001",
-  "nav": 94282.87,
+  "nav": 94307.05,
   "cash": 74044.21,
-  "invested_value": 20238.66,
+  "invested_value": 20262.84,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1084.3398,
-      "value": 9759.06,
+      "price": 1084.84,
+      "value": 9763.56,
       "pct_of_nav": 0.1035,
       "pe_ratio": null,
-      "return_1d": -0.011297402277680058,
+      "return_1d": -0.010841319194332334,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 436.65,
-      "value": 10479.6,
-      "pct_of_nav": 0.1112,
+      "price": 437.47,
+      "value": 10499.28,
+      "pct_of_nav": 0.1113,
       "pe_ratio": null,
-      "return_1d": 0.0071270412399667285,
+      "return_1d": 0.009018359627271946,
       "return_1w": null,
       "return_1m": null
     }
@@ -78,27 +78,27 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17585725107284775,
+  "drawdown_pct": 0.17564588954270907,
   "top10": [
     {
-      "ticker": "MA",
+      "ticker": "DOCU",
       "rank": 1,
-      "score": 66.75
+      "score": 74.75
     },
     {
-      "ticker": "COST",
+      "ticker": "MA",
       "rank": 2,
-      "score": 65.0
-    },
-    {
-      "ticker": "FTNT",
-      "rank": 3,
-      "score": 61.25
+      "score": 66.0
     },
     {
       "ticker": "V",
+      "rank": 3,
+      "score": 55.5
+    },
+    {
+      "ticker": "COST",
       "rank": 4,
-      "score": 55.0
+      "score": 51.75
     }
   ],
   "watchlist": {
@@ -125,8 +125,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.009532,
-    "qqq_1d": -0.015663
+    "spy_1d": 0.004465,
+    "qqq_1d": 0.008647
   },
   "nav_history": [
     {
@@ -487,10 +487,10 @@
     },
     {
       "date": "2026-12-08",
-      "nav": 94308.88
+      "nav": 94282.87
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-08T22:11:42.523996Z",
+  "generated_at": "2026-12-09T00:12:45.336777Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
