@@ -83,22 +83,22 @@
     {
       "ticker": "DOCU",
       "rank": 1,
-      "score": 74.75
+      "score": 75.25
     },
     {
       "ticker": "MA",
       "rank": 2,
-      "score": 66.0
+      "score": 65.5
     },
     {
       "ticker": "V",
       "rank": 3,
-      "score": 55.5
+      "score": 56.0
     },
     {
       "ticker": "COST",
       "rank": 4,
-      "score": 51.75
+      "score": 51.25
     }
   ],
   "watchlist": {
@@ -491,6 +491,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-09T03:51:26.442032Z",
+  "generated_at": "2026-12-09T03:58:00.551666Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
