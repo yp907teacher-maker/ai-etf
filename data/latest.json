@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "account_id": "acc_001",
-  "nav": 93808.36,
+  "nav": 93780.99,
   "cash": 73656.67,
-  "invested_value": 20151.69,
+  "invested_value": 20124.32,
   "positions": [
     {
       "ticker": "DOCU",
       "shares": 119,
-      "price": 84.51,
-      "value": 10056.69,
-      "pct_of_nav": 0.1072,
+      "price": 84.28,
+      "value": 10029.32,
+      "pct_of_nav": 0.1069,
       "pe_ratio": null,
-      "return_1d": 0.002253320683112096,
+      "return_1d": -0.00047438330170768557,
       "return_1w": null,
       "return_1m": null
     },
@@ -86,7 +86,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.16392961199898284,
+  "drawdown_pct": 0.16417354811000306,
   "top10": [
     {
       "ticker": "PANW",
@@ -99,14 +99,14 @@
       "score": 64.57142857142857
     },
     {
-      "ticker": "DOCU",
+      "ticker": "FTNT",
       "rank": 3,
-      "score": 54.85714285714287
+      "score": 55.14285714285714
     },
     {
-      "ticker": "FTNT",
+      "ticker": "DOCU",
       "rank": 4,
-      "score": 54.857142857142854
+      "score": 54.85714285714287
     },
     {
       "ticker": "V",
@@ -121,7 +121,7 @@
     {
       "ticker": "COST",
       "rank": 7,
-      "score": 46.57142857142857
+      "score": 46.285714285714285
     }
   ],
   "watchlist": {
@@ -514,6 +514,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-10T04:50:26.062098Z",
+  "generated_at": "2026-12-10T05:11:46.553153Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
