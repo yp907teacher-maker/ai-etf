@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-11",
+    "ticker": "DOCU",
+    "side": "sell",
+    "shares": 119,
+    "price": 83.697143,
+    "value": 9959.96,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 23,
+    "price": 435.568261,
+    "value": 10018.07,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 9,
+    "price": 1076.03,
+    "value": 9684.27,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 15,
+    "price": 672.08,
+    "value": 10081.2,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "PANW",
+    "side": "buy",
+    "shares": 23,
+    "price": 453.637826,
+    "value": 10433.67,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "COST",
+    "side": "sell",
+    "shares": 9,
+    "price": 1081.3,
+    "value": 9731.7,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 24,
+    "price": 435.044583,
+    "value": 10441.07,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "DOCU",
+    "side": "buy",
+    "shares": 119,
+    "price": 87.8,
+    "value": 10448.2,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "MA",
+    "side": "buy",
+    "shares": 15,
+    "price": 674.126,
+    "value": 10111.89,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-10",
     "ticker": "COST",
     "side": "sell",
