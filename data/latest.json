@@ -1,45 +1,74 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "account_id": "acc_001",
-  "nav": 93130.35,
-  "cash": 63560.96,
-  "invested_value": 29569.39,
+  "nav": 92817.91,
+  "cash": 72655.46,
+  "invested_value": 20162.45,
   "positions": [
     {
-      "ticker": "COST",
-      "shares": 9,
-      "price": 1062.18,
-      "value": 9559.62,
-      "pct_of_nav": 0.1026,
+      "ticker": "DOCU",
+      "shares": 125,
+      "price": 81.94,
+      "value": 10242.5,
+      "pct_of_nav": 0.1104,
       "pe_ratio": null,
-      "return_1d": -0.0038825118163401916,
+      "return_1d": 0.0,
       "return_1w": null,
       "return_1m": null
     },
     {
-      "ticker": "PANW",
-      "shares": 23,
-      "price": 441.99,
-      "value": 10165.77,
-      "pct_of_nav": 0.1092,
+      "ticker": "MA",
+      "shares": 15,
+      "price": 661.33,
+      "value": 9919.95,
+      "pct_of_nav": 0.1069,
       "pe_ratio": null,
-      "return_1d": 0.00653579887046822,
-      "return_1w": null,
-      "return_1m": null
-    },
-    {
-      "ticker": "V",
-      "shares": 23,
-      "price": 428.0,
-      "value": 9844.0,
-      "pct_of_nav": 0.1057,
-      "pe_ratio": null,
-      "return_1d": -0.005830294302106783,
+      "return_1d": 0.0,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "V",
+      "side": "sell",
+      "shares": 23,
+      "price": 429.25,
+      "value": 9872.75,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "sell",
+      "shares": 9,
+      "price": 1057.34,
+      "value": 9516.06,
+      "status": "filled"
+    },
+    {
+      "ticker": "MA",
+      "side": "buy",
+      "shares": 15,
+      "price": 662.666666,
+      "value": 9940.0,
+      "status": "filled"
+    },
+    {
+      "ticker": "DOCU",
+      "side": "buy",
+      "shares": 125,
+      "price": 82.88,
+      "value": 10360.0,
+      "status": "filled"
+    },
+    {
+      "ticker": "PANW",
+      "side": "sell",
+      "shares": 23,
+      "price": 435.03,
+      "value": 10005.69,
+      "status": "filled"
+    },
     {
       "ticker": "DOCU",
       "side": "sell",
@@ -79,71 +108,39 @@
       "price": 453.637826,
       "value": 10433.67,
       "status": "filled"
-    },
-    {
-      "ticker": "COST",
-      "side": "sell",
-      "shares": 9,
-      "price": 1081.3,
-      "value": 9731.7,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "sell",
-      "shares": 24,
-      "price": 435.044583,
-      "value": 10441.07,
-      "status": "filled"
-    },
-    {
-      "ticker": "DOCU",
-      "side": "buy",
-      "shares": 119,
-      "price": 87.8,
-      "value": 10448.2,
-      "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "buy",
-      "shares": 15,
-      "price": 674.126,
-      "value": 10111.89,
-      "status": "filled"
     }
   ],
-  "drawdown_pct": 0.16871363358966274,
+  "drawdown_pct": 0.1715024893420705,
   "top10": [
     {
       "ticker": "PANW",
       "rank": 1,
-      "score": 71.16666666666667
+      "score": 76.0
     },
     {
-      "ticker": "DOCU",
+      "ticker": "SHOP",
       "rank": 2,
-      "score": 61.833333333333336
+      "score": 59.833333333333336
     },
     {
       "ticker": "FTNT",
       "rank": 3,
-      "score": 58.666666666666686
+      "score": 55.83333333333334
     },
     {
       "ticker": "MA",
       "rank": 4,
-      "score": 52.5
-    },
-    {
-      "ticker": "COST",
-      "rank": 5,
-      "score": 52.33333333333333
+      "score": 54.5
     },
     {
       "ticker": "V",
+      "rank": 5,
+      "score": 53.50000000000001
+    },
+    {
+      "ticker": "COST",
       "rank": 6,
-      "score": 51.5
+      "score": 48.333333333333336
     }
   ],
   "watchlist": {
@@ -170,8 +167,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.02932,
-    "qqq_1d": -0.032263
+    "spy_1d": 0.002544,
+    "qqq_1d": 0.012599
   },
   "nav_history": [
     {
@@ -532,10 +529,10 @@
     },
     {
       "date": "2026-12-11",
-      "nav": 93117.84
+      "nav": 93130.35
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-11T10:31:26.997994Z",
+  "generated_at": "2026-12-12T03:55:37.644602Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
