@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "account_id": "acc_001",
-  "nav": 92817.91,
-  "cash": 72655.46,
+  "nav": 92817.29,
+  "cash": 72654.84,
   "invested_value": 20162.45,
   "positions": [
     {
@@ -110,39 +110,8 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.1715024893420705,
-  "top10": [
-    {
-      "ticker": "PANW",
-      "rank": 1,
-      "score": 76.0
-    },
-    {
-      "ticker": "SHOP",
-      "rank": 2,
-      "score": 59.833333333333336
-    },
-    {
-      "ticker": "FTNT",
-      "rank": 3,
-      "score": 55.83333333333334
-    },
-    {
-      "ticker": "MA",
-      "rank": 4,
-      "score": 54.5
-    },
-    {
-      "ticker": "V",
-      "rank": 5,
-      "score": 53.50000000000001
-    },
-    {
-      "ticker": "COST",
-      "rank": 6,
-      "score": 48.333333333333336
-    }
-  ],
+  "drawdown_pct": 0.1715080234944406,
+  "top10": [],
   "watchlist": {
     "AI & Chips": [
       "NVDA",
@@ -533,6 +502,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-12T08:32:42.984594Z",
+  "generated_at": "2026-12-12T08:55:33.426573Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
